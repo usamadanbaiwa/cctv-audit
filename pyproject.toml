@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cctv-audit"
+version = "1.0.0"
+description = "Camera inventory validation and authorized configuration review"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Usama Danbaiwa"}]
+dependencies = []
+
+[project.scripts]
+cctv-audit = "cctv_audit.cli:main"
+
+[project.urls]
+Repository = "https://github.com/usamadanbaiwa/cctv-audit"
+Issues = "https://github.com/usamadanbaiwa/cctv-audit/issues"
+
+[tool.setuptools.packages.find]
+include = ["cctv_audit*"]
